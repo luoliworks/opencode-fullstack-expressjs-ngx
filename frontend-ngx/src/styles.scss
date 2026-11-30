@@ -111,6 +111,338 @@ html {
   --app-shadow-md: 0 8px 24px rgba(31, 35, 40, 0.11), 0 2px 6px rgba(31, 35, 40, 0.06);
 }
 
+:root[data-theme='sepia'] {
+  color-scheme: light;
+
+  // Material 3 system overrides for sepia parchment palette
+  --mat-sys-background: #e2d8c5;
+  --mat-sys-surface: #f3ece0;
+  --mat-sys-surface-container-low: #f3ece0;
+  --mat-sys-surface-container: #e9e0cf;
+  --mat-sys-surface-container-high: #ddd2be;
+  --mat-sys-on-surface: #2e271f;
+  --mat-sys-on-surface-variant: #665a4b;
+  --mat-sys-outline: #988872;
+  --mat-sys-outline-variant: #cbbda6;
+  --mat-sys-primary: #235c4d;
+  --mat-sys-on-primary: #ffffff;
+  --mat-sys-primary-container: #d2e4dc;
+  --mat-sys-on-primary-container: #103027;
+  --mat-sys-secondary: #855529;
+  --mat-sys-tertiary: #a6510b;
+  --mat-sys-error: #b42318;
+
+  // App semantic tokens
+  --app-bg: #e2d8c5;
+  --app-surface: #f3ece0;
+  --app-surface-subtle: #e9e0cf;
+  --app-surface-elevated: #efe7d8;
+  --app-topbar-bg: rgba(243, 236, 224, 0.92);
+  --app-topbar-shadow: 0 1px 4px rgba(46, 39, 31, 0.08);
+  --app-border: #cbbda6;
+  --app-border-strong: #b3a288;
+
+  --app-primary: #235c4d;
+  --app-primary-hover: #1a473b;
+  --app-primary-soft: rgba(35, 92, 77, 0.14);
+  --app-primary-soft-strong: rgba(35, 92, 77, 0.22);
+  --app-primary-border: rgba(35, 92, 77, 0.34);
+
+  --app-accent: #a6510b;
+  --app-accent-soft: rgba(166, 81, 11, 0.12);
+  --app-accent-border: rgba(166, 81, 11, 0.32);
+
+  --app-success: #15803d;
+  --app-success-dot: #16a34a;
+  --app-success-soft: rgba(22, 163, 74, 0.12);
+
+  --app-danger: #b42318;
+  --app-danger-dot: #dc2626;
+  --app-danger-soft: rgba(220, 38, 38, 0.12);
+
+  --app-neutral-soft: rgba(102, 90, 75, 0.13);
+  --app-neutral-fg: #665a4b;
+
+  --app-avatar-bg: #dfcca9;
+  --app-avatar-fg: #543412;
+
+  --app-code-bg: #25201b;
+  --app-code-fg: #f0e9dc;
+  --app-inline-code-bg: rgba(35, 92, 77, 0.11);
+  --app-inline-code-fg: #1b4d40;
+
+  --app-chat-feed-bg: #ede4d4;
+  --app-chat-mine-bg: #235c4d;
+  --app-chat-mine-fg: #ffffff;
+  --app-chat-mine-link-fg: #fde68a;
+  --app-chat-mine-link-bg: rgba(255, 255, 255, 0.14);
+  --app-chat-mine-link-border: rgba(253, 230, 138, 0.42);
+  --app-chat-link-bg: rgba(35, 92, 77, 0.12);
+  --app-chat-link-hover-bg: rgba(35, 92, 77, 0.2);
+
+  --app-player-bg: #ebe2d2;
+  --app-cover-bg: #235c4d;
+  --app-cover-fg: #f3e3c3;
+
+  --app-draft-bg: rgba(166, 81, 11, 0.07);
+  --app-notice-bg: #f9e6b8;
+  --app-notice-fg: #853d0c;
+  --app-notice-border: #e5b961;
+
+  --app-radius-card: 14px;
+  --app-shadow-sm: 0 2px 8px rgba(46, 39, 31, 0.08), 0 1px 2px rgba(46, 39, 31, 0.05);
+  --app-shadow-md: 0 8px 24px rgba(46, 39, 31, 0.12), 0 2px 6px rgba(46, 39, 31, 0.06);
+}
+
+:root[data-theme='sage'] {
+  color-scheme: light;
+
+  // Material 3 system overrides for eye-care sage green palette
+  --mat-sys-background: #dde6df;
+  --mat-sys-surface: #f1f6f2;
+  --mat-sys-surface-container-low: #f1f6f2;
+  --mat-sys-surface-container: #e5eee7;
+  --mat-sys-surface-container-high: #d4e1d7;
+  --mat-sys-on-surface: #1d2922;
+  --mat-sys-on-surface-variant: #4e6256;
+  --mat-sys-outline: #7e9687;
+  --mat-sys-outline-variant: #bccbc0;
+  --mat-sys-primary: #1f5e4e;
+  --mat-sys-on-primary: #ffffff;
+  --mat-sys-primary-container: #cbe3d7;
+  --mat-sys-on-primary-container: #0f3127;
+  --mat-sys-secondary: #7c582d;
+  --mat-sys-tertiary: #a95610;
+  --mat-sys-error: #b91c1c;
+
+  // App semantic tokens
+  --app-bg: #dde6df;
+  --app-surface: #f1f6f2;
+  --app-surface-subtle: #e5eee7;
+  --app-surface-elevated: #ebf2ec;
+  --app-topbar-bg: rgba(241, 246, 242, 0.92);
+  --app-topbar-shadow: 0 1px 4px rgba(29, 41, 34, 0.07);
+  --app-border: #bccbc0;
+  --app-border-strong: #9db3a3;
+
+  --app-primary: #1f5e4e;
+  --app-primary-hover: #16483b;
+  --app-primary-soft: rgba(31, 94, 78, 0.14);
+  --app-primary-soft-strong: rgba(31, 94, 78, 0.22);
+  --app-primary-border: rgba(31, 94, 78, 0.34);
+
+  --app-accent: #a95610;
+  --app-accent-soft: rgba(169, 86, 16, 0.12);
+  --app-accent-border: rgba(169, 86, 16, 0.32);
+
+  --app-success: #15803d;
+  --app-success-dot: #16a34a;
+  --app-success-soft: rgba(22, 163, 74, 0.12);
+
+  --app-danger: #b91c1c;
+  --app-danger-dot: #dc2626;
+  --app-danger-soft: rgba(220, 38, 38, 0.12);
+
+  --app-neutral-soft: rgba(78, 98, 86, 0.13);
+  --app-neutral-fg: #4e6256;
+
+  --app-avatar-bg: #cde0d3;
+  --app-avatar-fg: #194538;
+
+  --app-code-bg: #1d2621;
+  --app-code-fg: #e8f0ea;
+  --app-inline-code-bg: rgba(31, 94, 78, 0.11);
+  --app-inline-code-fg: #174c3e;
+
+  --app-chat-feed-bg: #e8f0ea;
+  --app-chat-mine-bg: #1f5e4e;
+  --app-chat-mine-fg: #ffffff;
+  --app-chat-mine-link-fg: #fde68a;
+  --app-chat-mine-link-bg: rgba(255, 255, 255, 0.14);
+  --app-chat-mine-link-border: rgba(253, 230, 138, 0.42);
+  --app-chat-link-bg: rgba(31, 94, 78, 0.12);
+  --app-chat-link-hover-bg: rgba(31, 94, 78, 0.2);
+
+  --app-player-bg: #e5eee7;
+  --app-cover-bg: #1f5e4e;
+  --app-cover-fg: #e9f3ec;
+
+  --app-draft-bg: rgba(169, 86, 16, 0.06);
+  --app-notice-bg: #fef3c7;
+  --app-notice-fg: #92400e;
+  --app-notice-border: #f2c968;
+
+  --app-radius-card: 14px;
+  --app-shadow-sm: 0 2px 8px rgba(29, 41, 34, 0.07), 0 1px 2px rgba(29, 41, 34, 0.05);
+  --app-shadow-md: 0 8px 24px rgba(29, 41, 34, 0.11), 0 2px 6px rgba(29, 41, 34, 0.06);
+}
+
+:root[data-theme='dusk'] {
+  color-scheme: dark;
+
+  // Material 3 system overrides for warm dimmed charcoal palette
+  --mat-sys-background: #262422;
+  --mat-sys-surface: #322f2c;
+  --mat-sys-surface-container-low: #322f2c;
+  --mat-sys-surface-container: #3a3632;
+  --mat-sys-surface-container-high: #45403b;
+  --mat-sys-on-surface: #ebe6de;
+  --mat-sys-on-surface-variant: #b0a89d;
+  --mat-sys-outline: #80776c;
+  --mat-sys-outline-variant: #4d4740;
+  --mat-sys-primary: #73c7aa;
+  --mat-sys-on-primary: #112c24;
+  --mat-sys-primary-container: #234d40;
+  --mat-sys-on-primary-container: #c5eee0;
+  --mat-sys-secondary: #e3a85d;
+  --mat-sys-tertiary: #e3a85d;
+  --mat-sys-error: #f87171;
+
+  // App semantic tokens
+  --app-bg: #262422;
+  --app-surface: #322f2c;
+  --app-surface-subtle: #3a3632;
+  --app-surface-elevated: #413c37;
+  --app-topbar-bg: rgba(42, 39, 36, 0.92);
+  --app-topbar-shadow: 0 1px 6px rgba(0, 0, 0, 0.28);
+  --app-border: #4d4740;
+  --app-border-strong: #635b52;
+
+  --app-primary: #73c7aa;
+  --app-primary-hover: #8ad5bb;
+  --app-primary-soft: rgba(115, 199, 170, 0.15);
+  --app-primary-soft-strong: rgba(115, 199, 170, 0.24);
+  --app-primary-border: rgba(115, 199, 170, 0.36);
+
+  --app-accent: #e3a85d;
+  --app-accent-soft: rgba(227, 168, 93, 0.16);
+  --app-accent-border: rgba(227, 168, 93, 0.36);
+
+  --app-success: #4ade80;
+  --app-success-dot: #4ade80;
+  --app-success-soft: rgba(74, 222, 128, 0.14);
+
+  --app-danger: #f87171;
+  --app-danger-dot: #f87171;
+  --app-danger-soft: rgba(248, 113, 113, 0.14);
+
+  --app-neutral-soft: rgba(176, 168, 157, 0.16);
+  --app-neutral-fg: #bfb7ac;
+
+  --app-avatar-bg: #4b3d2c;
+  --app-avatar-fg: #f3d4a8;
+
+  --app-code-bg: #1e1c1a;
+  --app-code-fg: #ebe6de;
+  --app-inline-code-bg: rgba(115, 199, 170, 0.15);
+  --app-inline-code-fg: #a2e3cd;
+
+  --app-chat-feed-bg: #2c2926;
+  --app-chat-mine-bg: #296151;
+  --app-chat-mine-fg: #f3f7f5;
+  --app-chat-mine-link-fg: #fde68a;
+  --app-chat-mine-link-bg: rgba(255, 255, 255, 0.12);
+  --app-chat-mine-link-border: rgba(253, 230, 138, 0.36);
+  --app-chat-link-bg: rgba(115, 199, 170, 0.15);
+  --app-chat-link-hover-bg: rgba(115, 199, 170, 0.25);
+
+  --app-player-bg: #37332f;
+  --app-cover-bg: #296151;
+  --app-cover-fg: #f3e3c3;
+
+  --app-draft-bg: rgba(227, 168, 93, 0.09);
+  --app-notice-bg: rgba(227, 168, 93, 0.17);
+  --app-notice-fg: #f4cc92;
+  --app-notice-border: rgba(227, 168, 93, 0.36);
+
+  --app-radius-card: 14px;
+  --app-shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+  --app-shadow-md: 0 10px 26px rgba(0, 0, 0, 0.38);
+}
+
+:root[data-theme='twilight'] {
+  color-scheme: dark;
+
+  // Material 3 system overrides for twilight slate-blue palette
+  --mat-sys-background: #1e2631;
+  --mat-sys-surface: #283342;
+  --mat-sys-surface-container-low: #283342;
+  --mat-sys-surface-container: #2f3c4d;
+  --mat-sys-surface-container-high: #38475b;
+  --mat-sys-on-surface: #e6ecf2;
+  --mat-sys-on-surface-variant: #9fb0c4;
+  --mat-sys-outline: #6d8199;
+  --mat-sys-outline-variant: #3d4c61;
+  --mat-sys-primary: #6ec4a7;
+  --mat-sys-on-primary: #0e2921;
+  --mat-sys-primary-container: #1f483e;
+  --mat-sys-on-primary-container: #c0ebdc;
+  --mat-sys-secondary: #e4aa5e;
+  --mat-sys-tertiary: #e4aa5e;
+  --mat-sys-error: #f87171;
+
+  // App semantic tokens
+  --app-bg: #1e2631;
+  --app-surface: #283342;
+  --app-surface-subtle: #2f3c4d;
+  --app-surface-elevated: #354356;
+  --app-topbar-bg: rgba(34, 43, 56, 0.92);
+  --app-topbar-shadow: 0 1px 6px rgba(0, 0, 0, 0.32);
+  --app-border: #3d4c61;
+  --app-border-strong: #52647d;
+
+  --app-primary: #6ec4a7;
+  --app-primary-hover: #87d4ba;
+  --app-primary-soft: rgba(110, 196, 167, 0.15);
+  --app-primary-soft-strong: rgba(110, 196, 167, 0.24);
+  --app-primary-border: rgba(110, 196, 167, 0.36);
+
+  --app-accent: #e4aa5e;
+  --app-accent-soft: rgba(228, 170, 94, 0.16);
+  --app-accent-border: rgba(228, 170, 94, 0.36);
+
+  --app-success: #4ade80;
+  --app-success-dot: #4ade80;
+  --app-success-soft: rgba(74, 222, 128, 0.14);
+
+  --app-danger: #f87171;
+  --app-danger-dot: #f87171;
+  --app-danger-soft: rgba(248, 113, 113, 0.14);
+
+  --app-neutral-soft: rgba(159, 176, 196, 0.16);
+  --app-neutral-fg: #b3c2d4;
+
+  --app-avatar-bg: #35475e;
+  --app-avatar-fg: #dce8f5;
+
+  --app-code-bg: #171e27;
+  --app-code-fg: #e6ecf2;
+  --app-inline-code-bg: rgba(110, 196, 167, 0.15);
+  --app-inline-code-fg: #9ce0c9;
+
+  --app-chat-feed-bg: #232c39;
+  --app-chat-mine-bg: #255c4e;
+  --app-chat-mine-fg: #f3f7f5;
+  --app-chat-mine-link-fg: #fde68a;
+  --app-chat-mine-link-bg: rgba(255, 255, 255, 0.12);
+  --app-chat-mine-link-border: rgba(253, 230, 138, 0.36);
+  --app-chat-link-bg: rgba(110, 196, 167, 0.15);
+  --app-chat-link-hover-bg: rgba(110, 196, 167, 0.25);
+
+  --app-player-bg: #2c3849;
+  --app-cover-bg: #255c4e;
+  --app-cover-fg: #f3e3c3;
+
+  --app-draft-bg: rgba(228, 170, 94, 0.09);
+  --app-notice-bg: rgba(228, 170, 94, 0.17);
+  --app-notice-fg: #f4cc92;
+  --app-notice-border: rgba(228, 170, 94, 0.36);
+
+  --app-radius-card: 14px;
+  --app-shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.34);
+  --app-shadow-md: 0 10px 26px rgba(0, 0, 0, 0.44);
+}
+
 :root[data-theme='dark'] {
   color-scheme: dark;
 
@@ -226,6 +558,19 @@ body {
   .mat-icon {
     color: var(--app-primary);
   }
+}
+
+.theme-swatch {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin: 0 16px 0 3px;
+  border-radius: 50%;
+  flex: none;
+  vertical-align: middle;
+  background: linear-gradient(135deg, var(--swatch-bg) 50%, var(--swatch-surface) 50%);
+  border: 1px solid var(--app-border-strong);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
 }
 
 .menu-user {

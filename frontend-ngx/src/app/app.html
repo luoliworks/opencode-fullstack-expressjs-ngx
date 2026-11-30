@@ -224,12 +224,23 @@
       </button>
       <mat-menu #themeMenu="matMenu">
         @for (opt of theme.options; track opt.value) {
+          @if (opt.dividerBefore) {
+            <mat-divider />
+          }
           <button
             mat-menu-item
             [class.menu-active]="theme.mode() === opt.value"
             (click)="theme.setMode(opt.value)"
           >
-            <mat-icon>{{ opt.icon }}</mat-icon>
+            @if (opt.swatchBg) {
+              <span
+                class="theme-swatch"
+                [style.--swatch-bg]="opt.swatchBg"
+                [style.--swatch-surface]="opt.swatchSurface"
+              ></span>
+            } @else {
+              <mat-icon>{{ opt.icon }}</mat-icon>
+            }
             <span>{{ opt.labelKey | translate }}</span>
           </button>
         }

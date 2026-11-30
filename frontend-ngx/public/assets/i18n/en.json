@@ -27,6 +27,10 @@
     "language": "Language",
     "theme": "Theme",
     "themeLight": "Light",
+    "themeSepia": "Sepia",
+    "themeSage": "Sage",
+    "themeDusk": "Dusk",
+    "themeTwilight": "Twilight",
     "themeDark": "Dark",
     "themeSystem": "System",
     "menu": "Menu"

@@ -19,11 +19,13 @@
     <script>
       try {
         var m = localStorage.getItem('cms_theme');
-        var mode = m === 'light' || m === 'dark' || m === 'system' ? m : 'system';
-        var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-        var resolved = mode === 'system' ? (dark ? 'dark' : 'light') : mode;
+        var valid = { light: 1, sepia: 1, sage: 1, dusk: 1, twilight: 1, dark: 1, system: 1 };
+        var mode = m && valid[m] ? m : 'system';
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var resolved = mode === 'system' ? (prefersDark ? 'dark' : 'light') : mode;
+        var isDark = resolved === 'dark' || resolved === 'dusk' || resolved === 'twilight';
         document.documentElement.dataset.theme = resolved;
-        document.documentElement.style.colorScheme = resolved;
+        document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
       } catch (e) {}
     </script>
   </head>
