@@ -70,7 +70,25 @@ else
   log "Frontend already built and no new commits; skipping frontend build."
 fi
 
-# Step 4: Start Node server as PID 1
+# Step 4: Ensure local HTTPS certificates exist if certs/encode.sh is available
+CERT_KEY="$REPO_DIR/certs/cert.key"
+CERT_PEM="$REPO_DIR/certs/cert.pem"
+CERT_SCRIPT="$REPO_DIR/certs/encode.sh"
+
+if [[ ! -f "$CERT_KEY" || ! -f "$CERT_PEM" ]]; then
+  if [[ ! -f "$CERT_SCRIPT" ]]; then
+    log "WARN: $CERT_SCRIPT not found; HTTPS will remain disabled."
+  elif ! command -v openssl >/dev/null 2>&1; then
+    log "WARN: openssl command not found; cannot generate HTTPS certificates (HTTPS disabled)."
+  else
+    log "HTTPS certificates missing; generating via certs/encode.sh..."
+    if ! bash "$CERT_SCRIPT"; then
+      log "WARN: Failed to generate HTTPS certificates; continuing with HTTP only."
+    fi
+  fi
+fi
+
+# Step 5: Start Node server as PID 1
 ENTRY="$REPO_DIR/dist/index.js"
 if [[ ! -f "$ENTRY" ]]; then
   log "ERROR: Missing backend entry point at $ENTRY"
