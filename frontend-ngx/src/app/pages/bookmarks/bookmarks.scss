@@ -11,8 +11,8 @@
   margin-bottom: 1.15rem;
   padding: 0.65rem 0.9rem;
   border-radius: 10px;
-  background: rgba(124, 58, 237, 0.045);
-  border: 1px solid rgba(124, 58, 237, 0.14);
+  background: var(--app-surface-subtle);
+  border: 1px solid var(--app-border);
 }
 
 .tag-filter-label {
@@ -22,13 +22,13 @@
   margin-right: 0.25rem;
   font-size: 0.8125rem;
   font-weight: 600;
-  color: var(--mat-sys-on-surface-variant, #555);
+  color: var(--mat-sys-on-surface-variant);
 
   mat-icon {
     font-size: 1rem;
     width: 1rem;
     height: 1rem;
-    color: var(--mat-sys-primary, #7c3aed);
+    color: var(--app-primary);
   }
 }
 
@@ -37,9 +37,9 @@
   align-items: center;
   padding: 0.25rem 0.7rem;
   border-radius: 999px;
-  border: 1px solid rgba(124, 58, 237, 0.24);
-  background: var(--mat-sys-surface, #fff);
-  color: var(--mat-sys-on-surface, #333);
+  border: 1px solid var(--app-primary-border);
+  background: var(--app-surface);
+  color: var(--mat-sys-on-surface);
   font-size: 0.8125rem;
   font-weight: 500;
   line-height: 1.3;
@@ -47,19 +47,17 @@
   transition:
     background 120ms ease,
     color 120ms ease,
-    border-color 120ms ease,
-    box-shadow 120ms ease;
+    border-color 120ms ease;
 
   &:hover {
-    border-color: var(--mat-sys-primary, #7c3aed);
-    color: var(--mat-sys-primary, #7c3aed);
+    border-color: var(--app-primary);
+    color: var(--app-primary);
   }
 
   &.active {
-    background: var(--mat-sys-primary, #7c3aed);
-    border-color: var(--mat-sys-primary, #7c3aed);
-    color: var(--mat-sys-on-primary, #fff);
-    box-shadow: 0 2px 6px rgba(124, 58, 237, 0.25);
+    background: var(--mat-sys-primary);
+    border-color: var(--mat-sys-primary);
+    color: var(--mat-sys-on-primary);
   }
 }
 
@@ -82,8 +80,8 @@
   gap: 0.65rem;
   padding: 1rem 1.15rem;
   border-radius: 12px;
-  border: 1px solid var(--mat-sys-outline-variant, rgba(0, 0, 0, 0.12));
-  background: var(--mat-sys-surface, #fff);
+  border: 1px solid var(--app-border);
+  background: var(--app-surface);
   transition:
     transform 140ms ease,
     box-shadow 140ms ease,
@@ -91,8 +89,8 @@
 
   &:hover {
     transform: translateY(-2px);
-    border-color: var(--mat-sys-primary, #7c3aed);
-    box-shadow: 0 6px 18px rgba(124, 58, 237, 0.1);
+    border-color: var(--app-primary);
+    box-shadow: var(--app-shadow-md);
   }
 }
 
@@ -110,12 +108,12 @@
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: rgba(124, 58, 237, 0.12);
-  color: #7c3aed;
+  background: var(--app-primary-soft);
+  color: var(--app-primary);
 
   &.external {
-    background: rgba(79, 70, 229, 0.12);
-    color: #4f46e5;
+    background: var(--app-accent-soft);
+    color: var(--app-accent);
   }
 }
 
@@ -139,7 +137,7 @@
   word-break: break-word;
 
   &:hover {
-    color: var(--mat-sys-primary, #7c3aed);
+    color: var(--app-primary);
     text-decoration: underline;
   }
 }
@@ -166,9 +164,9 @@
   flex-shrink: 0;
   padding: 0.1rem 0.5rem;
   border-radius: 999px;
-  border: 1px solid rgba(124, 58, 237, 0.22);
-  background: rgba(124, 58, 237, 0.08);
-  color: var(--mat-sys-primary, #7c3aed);
+  border: 1px solid var(--app-primary-border);
+  background: var(--app-primary-soft);
+  color: var(--app-primary);
   font-size: 0.72rem;
   font-weight: 600;
   line-height: 1.3;
@@ -176,7 +174,7 @@
   transition: background 120ms ease;
 
   &:hover {
-    background: rgba(124, 58, 237, 0.16);
+    background: var(--app-primary-soft-strong);
   }
 }
 
@@ -189,16 +187,16 @@
   white-space: nowrap;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.75rem;
-  color: var(--mat-sys-on-surface-variant, #666);
+  color: var(--mat-sys-on-surface-variant);
 }
 
 .bookmark-desc {
   margin: 0;
   padding-top: 0.5rem;
-  border-top: 1px solid var(--mat-sys-outline-variant, rgba(0, 0, 0, 0.08));
+  border-top: 1px solid var(--app-border);
   font-size: 0.875rem;
   line-height: 1.45;
-  color: var(--mat-sys-on-surface-variant, #555);
+  color: var(--mat-sys-on-surface-variant);
   word-break: break-word;
 }
 
@@ -226,7 +224,7 @@
   flex-direction: column;
   align-items: center;
   padding: 2.5rem 1rem;
-  color: var(--mat-sys-on-surface-variant, #666);
+  color: var(--mat-sys-on-surface-variant);
 
   mat-icon {
     font-size: 2.5rem;
@@ -238,5 +236,5 @@
 }
 
 .form-error {
-  color: var(--mat-sys-error, #b00020);
+  color: var(--mat-sys-error);
 }

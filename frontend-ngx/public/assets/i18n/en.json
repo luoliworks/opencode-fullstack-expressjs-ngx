@@ -25,6 +25,10 @@
     "login": "Sign in",
     "logout": "Sign out",
     "language": "Language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
     "menu": "Menu"
   },
   "login": {

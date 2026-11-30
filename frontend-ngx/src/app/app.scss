@@ -1,9 +1,3 @@
-// Brand palette for the top bar (indigo -> violet gradient, amber accent).
-$indigo: #4f46e5;
-$violet: #7c3aed;
-$amber: #fbbf24;
-$ink: #1e1b4b;
-
 :host {
   display: block;
   height: 100%;
@@ -20,15 +14,18 @@ $ink: #1e1b4b;
   flex: 1 1 auto;
 }
 
-// ---------- Top bar ----------
+// ---------- Top bar (Warm frosted glass) ----------
 .topbar {
   position: sticky;
   top: 0;
   z-index: 10;
   gap: 0.25rem;
-  background: linear-gradient(90deg, $indigo 0%, $violet 100%);
-  color: #fff;
-  box-shadow: 0 2px 12px rgba(49, 46, 129, 0.35);
+  background: var(--app-topbar-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: var(--mat-sys-on-surface);
+  border-bottom: 1px solid var(--app-border);
+  box-shadow: var(--app-topbar-shadow);
 }
 
 .brand {
@@ -36,16 +33,16 @@ $ink: #1e1b4b;
   align-items: center;
   gap: 0.5rem;
   margin-right: 1rem;
-  color: inherit;
+  color: var(--mat-sys-on-surface);
   text-decoration: none;
-  font-weight: 600;
-  font-size: 1.2rem;
-  letter-spacing: 0.01em;
+  font-weight: 700;
+  font-size: 1.18rem;
+  letter-spacing: -0.01em;
   white-space: nowrap;
 }
 
 .brand-icon {
-  color: $amber;
+  color: var(--app-primary);
 }
 
 .desktop-nav {
@@ -54,38 +51,56 @@ $ink: #1e1b4b;
   gap: 0.25rem;
 }
 
-// M3 buttons set their own (dark) label/icon colors — pin everything inside
-// the toolbar to white so it reads on the gradient.
 .topbar .mat-mdc-button,
 .topbar .mat-mdc-button .mdc-button__label,
 .topbar .mat-mdc-button mat-icon,
 .topbar .mat-mdc-icon-button,
 .topbar .mat-mdc-icon-button mat-icon {
-  color: #fff;
+  color: var(--mat-sys-on-surface-variant);
 }
 
 .topbar .mat-mdc-button {
   border-radius: 999px;
   font-weight: 500;
-  opacity: 0.88;
   transition:
-    opacity 120ms ease,
+    color 120ms ease,
     background-color 120ms ease;
 
   &:hover {
-    opacity: 1;
+    background-color: var(--app-primary-soft);
+    color: var(--mat-sys-on-surface);
+
+    .mdc-button__label,
+    mat-icon {
+      color: var(--mat-sys-on-surface);
+    }
   }
 }
 
-// Current section: frosted pill with an amber underline dot.
+.topbar .mat-mdc-icon-button:hover mat-icon {
+  color: var(--mat-sys-on-surface);
+}
+
 .topbar .active-link {
-  opacity: 1;
-  background-color: rgba(255, 255, 255, 0.18);
-  box-shadow: inset 0 -2px 0 $amber;
+  background-color: var(--app-primary-soft);
+  border: 1px solid var(--app-primary-border);
+  color: var(--app-primary);
+  font-weight: 600;
+
+  .mdc-button__label,
+  mat-icon {
+    color: var(--app-primary);
+  }
 }
 
 .login-btn {
-  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  border: 1px solid var(--app-border-strong) !important;
+  color: var(--mat-sys-on-surface) !important;
+
+  .mdc-button__label,
+  mat-icon {
+    color: var(--mat-sys-on-surface) !important;
+  }
 }
 
 // ---------- User chip (avatar + name) ----------
@@ -95,19 +110,22 @@ $ink: #1e1b4b;
   gap: 0.5rem;
   margin-left: 0.25rem;
   padding: 3px 12px 3px 3px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
+  border: 1px solid var(--app-border);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.12);
-  color: #fff;
+  background: var(--app-surface);
+  color: var(--mat-sys-on-surface);
   font: inherit;
   font-size: 0.9rem;
   font-weight: 500;
   cursor: pointer;
-  transition: background-color 120ms ease;
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease;
 
   &:hover,
   &:focus-visible {
-    background: rgba(255, 255, 255, 0.24);
+    background: var(--app-surface-subtle);
+    border-color: var(--app-border-strong);
     outline: none;
   }
 }
@@ -120,9 +138,9 @@ $ink: #1e1b4b;
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background-color: $amber;
-  color: $ink;
-  font-size: 1rem;
+  background-color: var(--app-avatar-bg);
+  color: var(--app-avatar-fg);
+  font-size: 0.95rem;
   font-weight: 700;
   line-height: 1;
 }
@@ -131,6 +149,8 @@ $ink: #1e1b4b;
 .drawer {
   width: 280px;
   border-radius: 0;
+  background-color: var(--app-surface);
+  border-right: 1px solid var(--app-border);
   --mdc-list-list-item-container-shape: 0px;
   --mat-list-active-indicator-shape: 0px;
 }
@@ -151,8 +171,9 @@ $ink: #1e1b4b;
   justify-content: space-between;
   height: 64px;
   padding: 0 0.5rem 0 1rem;
-  background: linear-gradient(90deg, $indigo 0%, $violet 100%);
-  color: #fff;
+  background: var(--app-surface-subtle);
+  color: var(--mat-sys-on-surface);
+  border-bottom: 1px solid var(--app-border);
 
   .brand {
     margin-right: 0;
@@ -160,12 +181,12 @@ $ink: #1e1b4b;
 
   .mat-mdc-icon-button,
   .mat-mdc-icon-button mat-icon {
-    color: #fff;
+    color: var(--mat-sys-on-surface-variant);
   }
 }
 
 .drawer [mat-subheader] {
-  color: $violet;
+  color: var(--app-primary);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -173,11 +194,11 @@ $ink: #1e1b4b;
 }
 
 .drawer .drawer-active {
-  background-color: rgba(124, 58, 237, 0.12);
+  background-color: var(--app-primary-soft);
 
   .mat-icon,
   [matListItemTitle] {
-    color: $violet;
+    color: var(--app-primary);
     font-weight: 600;
   }
 }
@@ -207,7 +228,7 @@ main {
   display: none;
 }
 
-// Narrow screens: page links move into the drawer; keep brand, language
+// Narrow screens: page links move into the drawer; keep brand, theme, language
 // and avatar visible in the bar.
 @media (max-width: 719px) {
   .desktop-only,
@@ -221,7 +242,7 @@ main {
   }
 
   .brand {
-    font-size: 1.1rem;
+    font-size: 1.08rem;
   }
 
   .user-chip {

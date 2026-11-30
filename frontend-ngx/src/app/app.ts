@@ -12,6 +12,7 @@ import { MatToolbarModule } from '@angular/material/toolbar';
 import { TranslatePipe } from '@ngx-translate/core';
 import { AuthService } from './services/auth.service';
 import { LanguageService } from './services/language.service';
+import { ThemeService } from './services/theme.service';
 
 @Component({
   imports: [
@@ -34,6 +35,7 @@ import { LanguageService } from './services/language.service';
 export class App {
   readonly auth = inject(AuthService);
   readonly lang = inject(LanguageService);
+  readonly theme = inject(ThemeService);
   private readonly router = inject(Router);
 
   private readonly drawer = viewChild<MatSidenav>('drawer');

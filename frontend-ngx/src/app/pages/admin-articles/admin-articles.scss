@@ -9,23 +9,23 @@
 
 .table-wrap {
   overflow-x: auto;
-  border: 1px solid var(--mat-sys-outline-variant, rgba(0, 0, 0, 0.12));
+  border: 1px solid var(--app-border);
   border-radius: 12px;
   margin-bottom: 0.75rem;
 }
 
 .admin-table {
   th.mat-mdc-header-cell {
-    background: rgba(124, 58, 237, 0.04);
+    background: var(--app-surface-subtle);
     font-size: 0.75rem;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.04em;
-    color: var(--mat-sys-on-surface-variant, #666);
+    color: var(--mat-sys-on-surface-variant);
   }
 
   tr.mat-mdc-row:hover {
-    background: rgba(124, 58, 237, 0.03);
+    background: var(--app-primary-soft);
   }
 
   tr.mat-mdc-row:last-child td.mat-mdc-cell {
@@ -39,7 +39,7 @@
   text-decoration: none;
 
   &:hover {
-    color: var(--mat-sys-primary, #7c3aed);
+    color: var(--app-primary);
     text-decoration: underline;
   }
 }
@@ -53,8 +53,8 @@
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   padding: 2px 7px;
   border-radius: 6px;
-  background: rgba(124, 58, 237, 0.08);
-  color: #7c3aed;
+  background: var(--app-primary-soft);
+  color: var(--app-primary);
   font-size: 0.78rem;
 }
 
@@ -67,29 +67,29 @@
   font-size: 0.78rem;
   font-weight: 600;
   text-transform: capitalize;
-  background: rgba(217, 119, 6, 0.12);
-  color: #b45309;
+  background: var(--app-accent-soft);
+  color: var(--app-accent);
 
   .status-dot {
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: #d97706;
+    background: var(--app-accent);
   }
 
   &.published {
-    background: rgba(22, 163, 74, 0.12);
-    color: #15803d;
+    background: var(--app-success-soft);
+    color: var(--app-success);
 
     .status-dot {
-      background: #16a34a;
+      background: var(--app-success-dot);
     }
   }
 }
 
 .muted-cell {
   font-size: 0.85rem;
-  color: var(--mat-sys-on-surface-variant, #666);
+  color: var(--mat-sys-on-surface-variant);
   white-space: nowrap;
 }
 
@@ -114,5 +114,5 @@
 }
 
 .form-error {
-  color: var(--mat-sys-error, #b00020);
+  color: var(--mat-sys-error);
 }

@@ -6,8 +6,8 @@
 
 .article-hero {
   padding: 1.75rem 2rem 1.5rem;
-  background: linear-gradient(135deg, rgba(79, 70, 229, 0.06) 0%, rgba(124, 58, 237, 0.1) 100%);
-  border-bottom: 1px solid var(--mat-sys-outline-variant, rgba(0, 0, 0, 0.08));
+  background: var(--app-surface-subtle);
+  border-bottom: 1px solid var(--app-border);
 }
 
 .article-top-bar {
@@ -26,9 +26,9 @@
   border-radius: 999px;
 
   &.bookmarked {
-    background: rgba(124, 58, 237, 0.12);
-    border-color: #7c3aed;
-    color: #6d28d9;
+    background: var(--app-primary-soft);
+    border-color: var(--app-primary);
+    color: var(--app-primary);
   }
 }
 
@@ -37,7 +37,7 @@
   font-size: 2rem;
   font-weight: 800;
   line-height: 1.25;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
   color: var(--mat-sys-on-surface);
 }
 
@@ -47,7 +47,7 @@
   align-items: center;
   gap: 0.5rem;
   font-size: 0.85rem;
-  color: var(--mat-sys-on-surface-variant, #666);
+  color: var(--mat-sys-on-surface-variant);
 }
 
 .meta-item {
@@ -59,7 +59,7 @@
     font-size: 1rem;
     width: 1rem;
     height: 1rem;
-    color: #7c3aed;
+    color: var(--app-primary);
   }
 }
 
@@ -67,8 +67,8 @@
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   padding: 2px 8px;
   border-radius: 6px;
-  background: rgba(124, 58, 237, 0.1);
-  color: #7c3aed;
+  background: var(--app-primary-soft);
+  color: var(--app-primary);
   font-size: 0.78rem;
 }
 
@@ -81,22 +81,22 @@
   font-size: 0.78rem;
   font-weight: 600;
   text-transform: capitalize;
-  background: rgba(217, 119, 6, 0.14);
-  color: #b45309;
+  background: var(--app-accent-soft);
+  color: var(--app-accent);
 
   .status-dot {
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: #d97706;
+    background: var(--app-accent);
   }
 
   &.published {
-    background: rgba(22, 163, 74, 0.12);
-    color: #15803d;
+    background: var(--app-success-soft);
+    color: var(--app-success);
 
     .status-dot {
-      background: #16a34a;
+      background: var(--app-success-dot);
     }
   }
 }
@@ -108,7 +108,7 @@
 .article-footer {
   padding-top: 1.25rem;
   margin-top: 0.5rem;
-  border-top: 1px solid var(--mat-sys-outline-variant, rgba(0, 0, 0, 0.08));
+  border-top: 1px solid var(--app-border);
 }
 
 .empty-state {
@@ -117,14 +117,14 @@
   align-items: center;
   text-align: center;
   padding: 2.5rem 1rem;
-  color: var(--mat-sys-on-surface-variant, #666);
+  color: var(--mat-sys-on-surface-variant);
 
   mat-icon {
     font-size: 2.75rem;
     width: 2.75rem;
     height: 2.75rem;
     margin-bottom: 0.5rem;
-    color: #7c3aed;
+    color: var(--app-primary);
     opacity: 0.75;
   }
 

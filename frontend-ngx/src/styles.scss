@@ -1,8 +1,6 @@
 // Include theming for Angular Material with `mat.theme()`.
 // This Sass mixin will define CSS variables that are used for styling Angular Material
 // components according to the Material 3 design spec.
-// Learn more about theming and how to use it for your application's
-// custom components at https://material.angular.dev/guide/theming
 @use '@angular/material' as mat;
 
 html {
@@ -10,33 +8,201 @@ html {
   @include mat.theme(
     (
       color: (
-        primary: mat.$violet-palette,
+        primary: mat.$green-palette,
         tertiary: mat.$orange-palette,
       ),
-      typography: Roboto,
+      typography: (
+        'Inter',
+        -apple-system,
+        BlinkMacSystemFont,
+        'PingFang SC',
+        'Hiragino Sans GB',
+        'Microsoft YaHei',
+        'Roboto',
+        sans-serif,
+      ),
       density: 0,
     )
   );
 }
 
-body {
-  // Default the application to a light color theme. This can be changed to
-  // `dark` to enable the dark color theme, or to `light dark` to defer to the
-  // user's system settings.
+// ---------- Warm Editorial Theme Tokens (Scheme A) ----------
+:root,
+:root[data-theme='light'] {
   color-scheme: light;
 
-  // Set a default background, font and text colors for the application using
-  // Angular Material's system-level CSS variables. Learn more about these
-  // variables at https://material.angular.dev/guide/system-variables
-  background-color: var(--mat-sys-surface);
+  // Material 3 system overrides for warm paper & pine green palette
+  --mat-sys-background: #ede9e0;
+  --mat-sys-surface: #ffffff;
+  --mat-sys-surface-container-low: #ffffff;
+  --mat-sys-surface-container: #f5f2eb;
+  --mat-sys-surface-container-high: #e8e2d7;
+  --mat-sys-on-surface: #1f2328;
+  --mat-sys-on-surface-variant: #57534e;
+  --mat-sys-outline: #a89f91;
+  --mat-sys-outline-variant: #d8d1c5;
+  --mat-sys-primary: #266353;
+  --mat-sys-on-primary: #ffffff;
+  --mat-sys-primary-container: #d8ede6;
+  --mat-sys-on-primary-container: #11332a;
+  --mat-sys-secondary: #8a5a2b;
+  --mat-sys-tertiary: #b45309;
+  --mat-sys-error: #b91c1c;
+
+  // App semantic tokens
+  --app-bg: #ede9e0;
+  --app-surface: #ffffff;
+  --app-surface-subtle: #f5f2eb;
+  --app-surface-elevated: #faf8f4;
+  --app-topbar-bg: rgba(255, 255, 255, 0.9);
+  --app-topbar-shadow: 0 1px 4px rgba(31, 35, 40, 0.06);
+  --app-border: #d8d1c5;
+  --app-border-strong: #c2b9a8;
+
+  --app-primary: #266353;
+  --app-primary-hover: #1d4e41;
+  --app-primary-soft: rgba(38, 99, 83, 0.14);
+  --app-primary-soft-strong: rgba(38, 99, 83, 0.22);
+  --app-primary-border: rgba(38, 99, 83, 0.34);
+
+  --app-accent: #b45309;
+  --app-accent-soft: rgba(180, 83, 9, 0.12);
+  --app-accent-border: rgba(180, 83, 9, 0.32);
+
+  --app-success: #15803d;
+  --app-success-dot: #16a34a;
+  --app-success-soft: rgba(22, 163, 74, 0.12);
+
+  --app-danger: #b91c1c;
+  --app-danger-dot: #dc2626;
+  --app-danger-soft: rgba(220, 38, 38, 0.12);
+
+  --app-neutral-soft: rgba(87, 83, 78, 0.12);
+  --app-neutral-fg: #57534e;
+
+  --app-avatar-bg: #e9dcc6;
+  --app-avatar-fg: #5c3a14;
+
+  --app-code-bg: #23211e;
+  --app-code-fg: #efeae2;
+  --app-inline-code-bg: rgba(47, 111, 94, 0.1);
+  --app-inline-code-fg: #1f5345;
+
+  --app-chat-feed-bg: #f5f2eb;
+  --app-chat-mine-bg: #2f6f5e;
+  --app-chat-mine-fg: #ffffff;
+  --app-chat-mine-link-fg: #fde68a;
+  --app-chat-mine-link-bg: rgba(255, 255, 255, 0.14);
+  --app-chat-mine-link-border: rgba(253, 230, 138, 0.42);
+  --app-chat-link-bg: rgba(47, 111, 94, 0.1);
+  --app-chat-link-hover-bg: rgba(47, 111, 94, 0.18);
+
+  --app-player-bg: #f4f0e8;
+  --app-cover-bg: #2f6f5e;
+  --app-cover-fg: #f3e3c3;
+
+  --app-draft-bg: rgba(180, 83, 9, 0.06);
+  --app-notice-bg: #fef3c7;
+  --app-notice-fg: #92400e;
+  --app-notice-border: #fcd34d;
+
+  --app-radius-card: 14px;
+  --app-shadow-sm: 0 2px 8px rgba(31, 35, 40, 0.07), 0 1px 2px rgba(31, 35, 40, 0.05);
+  --app-shadow-md: 0 8px 24px rgba(31, 35, 40, 0.11), 0 2px 6px rgba(31, 35, 40, 0.06);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  // Material 3 system overrides for warm charcoal & sage green palette
+  --mat-sys-background: #11100e;
+  --mat-sys-surface: #1e1c19;
+  --mat-sys-surface-container-low: #1e1c19;
+  --mat-sys-surface-container: #26231f;
+  --mat-sys-surface-container-high: #302c27;
+  --mat-sys-on-surface: #e8e3da;
+  --mat-sys-on-surface-variant: #a8a095;
+  --mat-sys-outline: #6e665c;
+  --mat-sys-outline-variant: #3a352f;
+  --mat-sys-primary: #6ec4a7;
+  --mat-sys-on-primary: #0f2922;
+  --mat-sys-primary-container: #1f473b;
+  --mat-sys-on-primary-container: #bfead9;
+  --mat-sys-secondary: #e0a458;
+  --mat-sys-tertiary: #e0a458;
+  --mat-sys-error: #f87171;
+
+  // App semantic tokens
+  --app-bg: #11100e;
+  --app-surface: #1e1c19;
+  --app-surface-subtle: #26231f;
+  --app-surface-elevated: #2b2722;
+  --app-topbar-bg: rgba(26, 24, 21, 0.9);
+  --app-topbar-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+  --app-border: #3a352f;
+  --app-border-strong: #4e473f;
+
+  --app-primary: #6ec4a7;
+  --app-primary-hover: #86d3b9;
+  --app-primary-soft: rgba(110, 196, 167, 0.14);
+  --app-primary-soft-strong: rgba(110, 196, 167, 0.22);
+  --app-primary-border: rgba(110, 196, 167, 0.34);
+
+  --app-accent: #e0a458;
+  --app-accent-soft: rgba(224, 164, 88, 0.16);
+  --app-accent-border: rgba(224, 164, 88, 0.35);
+
+  --app-success: #4ade80;
+  --app-success-dot: #4ade80;
+  --app-success-soft: rgba(74, 222, 128, 0.14);
+
+  --app-danger: #f87171;
+  --app-danger-dot: #f87171;
+  --app-danger-soft: rgba(248, 113, 113, 0.14);
+
+  --app-neutral-soft: rgba(168, 160, 149, 0.16);
+  --app-neutral-fg: #b8b0a4;
+
+  --app-avatar-bg: #3d3122;
+  --app-avatar-fg: #f0cfa0;
+
+  --app-code-bg: #12110f;
+  --app-code-fg: #e8e3da;
+  --app-inline-code-bg: rgba(110, 196, 167, 0.14);
+  --app-inline-code-fg: #9ce0c9;
+
+  --app-chat-feed-bg: #181614;
+  --app-chat-mine-bg: #26594b;
+  --app-chat-mine-fg: #f3f7f5;
+  --app-chat-mine-link-fg: #fde68a;
+  --app-chat-mine-link-bg: rgba(255, 255, 255, 0.12);
+  --app-chat-mine-link-border: rgba(253, 230, 138, 0.36);
+  --app-chat-link-bg: rgba(110, 196, 167, 0.14);
+  --app-chat-link-hover-bg: rgba(110, 196, 167, 0.24);
+
+  --app-player-bg: #23201c;
+  --app-cover-bg: #26594b;
+  --app-cover-fg: #f3e3c3;
+
+  --app-draft-bg: rgba(224, 164, 88, 0.08);
+  --app-notice-bg: rgba(224, 164, 88, 0.16);
+  --app-notice-fg: #f3c88c;
+  --app-notice-border: rgba(224, 164, 88, 0.35);
+
+  --app-radius-card: 14px;
+  --app-shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.38);
+  --app-shadow-md: 0 10px 26px rgba(0, 0, 0, 0.48);
+}
+
+body {
+  background-color: var(--app-bg);
   color: var(--mat-sys-on-surface);
   font: var(--mat-sys-body-medium);
-
-  // Reset the user agent margin.
   margin: 0;
   height: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
-/* You can add global styles to this file, and also import other style files */
 
 // Fullscreen dialog shell (overlay pane lives outside component viewencapsulation,
 // so the surface reset has to be global).
@@ -46,22 +212,19 @@ body {
 
 // Material zeroes the content's top padding when a dialog title is present
 // (.mat-mdc-dialog-title + .mat-mdc-dialog-content { padding-top: 0 }).
-// With overflow: auto that clips the floating outline label of the first
-// field (measured: label floats 7px above a zero-padded content box).
 // Doubled class beats Material's rule on specificity (same order-safe).
 .mat-mdc-dialog-container .mat-mdc-dialog-title + .mat-mdc-dialog-content.mat-mdc-dialog-content {
   padding-top: 12px;
 }
 
-
 // Top-bar menus (mat-menu panels render in the overlay container, outside
 // the App component's view encapsulation, so these live here).
 .mat-mdc-menu-item.menu-active {
-  background-color: rgba(124, 58, 237, 0.12);
-  color: #7c3aed;
+  background-color: var(--app-primary-soft);
+  color: var(--app-primary);
 
   .mat-icon {
-    color: #7c3aed;
+    color: var(--app-primary);
   }
 }
 
@@ -80,8 +243,8 @@ body {
     width: 36px;
     height: 36px;
     border-radius: 50%;
-    background-color: #fbbf24;
-    color: #1e1b4b;
+    background-color: var(--app-avatar-bg);
+    color: var(--app-avatar-fg);
     font-weight: 700;
   }
 }
@@ -96,11 +259,16 @@ body {
   text-transform: capitalize;
 }
 
-// ---------- Page header toolbar ----------
-// Shared layout for mat-card-header when pairing a title/subtitle on the left
-// with an action button on the right (and optional back-link above/below).
+// ---------- Cards & Page header toolbar ----------
 .mat-mdc-card {
   overflow: hidden;
+  --mat-card-elevated-container-color: var(--app-surface);
+  --mdc-elevated-card-container-color: var(--app-surface);
+  --mat-card-elevated-container-elevation: var(--app-shadow-sm);
+  background-color: var(--app-surface);
+  border: 1px solid var(--app-border);
+  border-radius: var(--app-radius-card);
+  box-shadow: var(--app-shadow-sm);
 }
 
 .mat-mdc-card-header.page-header {
@@ -111,8 +279,8 @@ body {
   gap: 1rem;
   padding: 1.35rem 1.5rem 1.15rem;
   margin-bottom: 1.25rem;
-  background: linear-gradient(135deg, rgba(79, 70, 229, 0.06) 0%, rgba(124, 58, 237, 0.1) 100%);
-  border-bottom: 1px solid var(--mat-sys-outline-variant, rgba(0, 0, 0, 0.08));
+  background: var(--app-surface-subtle);
+  border-bottom: 1px solid var(--app-border);
 
   .mat-mdc-card-title {
     font-size: 1.5rem;
@@ -124,7 +292,7 @@ body {
   .mat-mdc-card-subtitle {
     font-size: 0.9rem;
     line-height: 1.4;
-    color: var(--mat-sys-on-surface-variant, #555);
+    color: var(--mat-sys-on-surface-variant);
   }
 }
 
@@ -136,7 +304,7 @@ body {
 .back-link {
   display: inline-block;
   margin-top: 0.15rem;
-  color: var(--mat-sys-primary);
+  color: var(--app-primary);
   text-decoration: none;
   font-weight: 500;
   font-size: 0.875rem;
@@ -149,7 +317,7 @@ body {
 // ---------- Shared Markdown body typography ----------
 .markdown-body {
   font-size: 1.05rem;
-  line-height: 1.75;
+  line-height: 1.8;
   color: var(--mat-sys-on-surface);
   word-break: break-word;
 
@@ -167,7 +335,7 @@ body {
   h4,
   h5,
   h6 {
-    margin: 1.4rem 0 0.65rem;
+    margin: 1.45rem 0 0.65rem;
     font-weight: 700;
     line-height: 1.3;
     color: var(--mat-sys-on-surface);
@@ -176,13 +344,13 @@ body {
   h1 {
     font-size: 1.65rem;
     padding-bottom: 0.3rem;
-    border-bottom: 1px solid var(--mat-sys-outline-variant, rgba(0, 0, 0, 0.1));
+    border-bottom: 1px solid var(--app-border);
   }
 
   h2 {
     font-size: 1.4rem;
     padding-bottom: 0.25rem;
-    border-bottom: 1px solid var(--mat-sys-outline-variant, rgba(0, 0, 0, 0.08));
+    border-bottom: 1px solid var(--app-border);
   }
 
   h3 {
@@ -198,7 +366,7 @@ body {
   }
 
   a {
-    color: var(--mat-sys-primary, #7c3aed);
+    color: var(--app-primary);
     text-decoration: underline;
     text-underline-offset: 2px;
     font-weight: 500;
@@ -225,10 +393,10 @@ body {
   blockquote {
     margin: 0 0 1rem;
     padding: 0.65rem 1rem;
-    border-left: 4px solid var(--mat-sys-primary, #7c3aed);
-    background: rgba(124, 58, 237, 0.05);
+    border-left: 4px solid var(--app-primary);
+    background: var(--app-primary-soft);
     border-radius: 0 8px 8px 0;
-    color: var(--mat-sys-on-surface-variant, #444);
+    color: var(--mat-sys-on-surface-variant);
 
     p:last-child {
       margin-bottom: 0;
@@ -240,16 +408,17 @@ body {
     font-size: 0.875em;
     padding: 0.15rem 0.4rem;
     border-radius: 5px;
-    background: rgba(124, 58, 237, 0.1);
-    color: #5b21b6;
+    background: var(--app-inline-code-bg);
+    color: var(--app-inline-code-fg);
   }
 
   pre.md-code-block {
     margin: 0 0 1.15rem;
     padding: 1rem 1.15rem;
     border-radius: 10px;
-    background: #1e1b4b;
-    color: #f8fafc;
+    background: var(--app-code-bg);
+    color: var(--app-code-fg);
+    border: 1px solid var(--app-border);
     overflow-x: auto;
     line-height: 1.55;
 
@@ -263,7 +432,7 @@ body {
 
   hr {
     border: 0;
-    border-top: 1px solid var(--mat-sys-outline-variant, rgba(0, 0, 0, 0.12));
+    border-top: 1px solid var(--app-border);
     margin: 1.5rem 0;
   }
 
@@ -286,12 +455,12 @@ body {
     th,
     td {
       padding: 0.55rem 0.8rem;
-      border: 1px solid var(--mat-sys-outline-variant, rgba(0, 0, 0, 0.12));
+      border: 1px solid var(--app-border);
       text-align: left;
     }
 
     th {
-      background: rgba(124, 58, 237, 0.06);
+      background: var(--app-surface-subtle);
       font-weight: 600;
     }
   }

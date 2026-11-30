@@ -216,6 +216,27 @@
 
       <button
         mat-icon-button
+        class="theme-btn"
+        [matMenuTriggerFor]="themeMenu"
+        [attr.aria-label]="'nav.theme' | translate"
+      >
+        <mat-icon>{{ theme.currentIcon() }}</mat-icon>
+      </button>
+      <mat-menu #themeMenu="matMenu">
+        @for (opt of theme.options; track opt.value) {
+          <button
+            mat-menu-item
+            [class.menu-active]="theme.mode() === opt.value"
+            (click)="theme.setMode(opt.value)"
+          >
+            <mat-icon>{{ opt.icon }}</mat-icon>
+            <span>{{ opt.labelKey | translate }}</span>
+          </button>
+        }
+      </mat-menu>
+
+      <button
+        mat-icon-button
         class="lang-btn"
         [matMenuTriggerFor]="langMenu"
         [attr.aria-label]="'nav.language' | translate"
