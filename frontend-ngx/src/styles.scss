@@ -88,17 +88,17 @@ html {
   --app-inline-code-bg: rgba(47, 111, 94, 0.1);
   --app-inline-code-fg: #1f5345;
 
-  --app-chat-feed-bg: #f5f2eb;
-  --app-chat-mine-bg: #2f6f5e;
+  --app-chat-feed-bg: #faf8f3;
+  --app-chat-mine-bg: #266353;
   --app-chat-mine-fg: #ffffff;
   --app-chat-mine-link-fg: #fde68a;
   --app-chat-mine-link-bg: rgba(255, 255, 255, 0.14);
   --app-chat-mine-link-border: rgba(253, 230, 138, 0.42);
-  --app-chat-link-bg: rgba(47, 111, 94, 0.1);
-  --app-chat-link-hover-bg: rgba(47, 111, 94, 0.18);
+  --app-chat-link-bg: rgba(38, 99, 83, 0.12);
+  --app-chat-link-hover-bg: rgba(38, 99, 83, 0.2);
 
   --app-player-bg: #f4f0e8;
-  --app-cover-bg: #2f6f5e;
+  --app-cover-bg: #266353;
   --app-cover-fg: #f3e3c3;
 
   --app-draft-bg: rgba(180, 83, 9, 0.06);
@@ -171,7 +171,7 @@ html {
   --app-inline-code-bg: rgba(110, 196, 167, 0.14);
   --app-inline-code-fg: #9ce0c9;
 
-  --app-chat-feed-bg: #181614;
+  --app-chat-feed-bg: #171512;
   --app-chat-mine-bg: #26594b;
   --app-chat-mine-fg: #f3f7f5;
   --app-chat-mine-link-fg: #fde68a;
@@ -265,6 +265,10 @@ body {
   --mat-card-elevated-container-color: var(--app-surface);
   --mdc-elevated-card-container-color: var(--app-surface);
   --mat-card-elevated-container-elevation: var(--app-shadow-sm);
+  --mat-card-outlined-container-color: var(--app-surface);
+  --mdc-outlined-card-container-color: var(--app-surface);
+  --mat-card-outlined-outline-color: var(--app-border);
+  --mdc-outlined-card-outline-color: var(--app-border);
   background-color: var(--app-surface);
   border: 1px solid var(--app-border);
   border-radius: var(--app-radius-card);
