@@ -4,13 +4,15 @@
   "description": "Full-stack Content Management and Bookmarking System powered by Express 5, TypeScript, SQLite (Drizzle ORM), and Angular 22.",
   "main": "dist/index.js",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
+    "dev": "npm run build:frontend:dev && npm run build && tsx watch src/index.ts",
     "build": "tsc",
-    "start": "npm run build && node dist/index.js"
+    "build:frontend": "npm --prefix frontend-ngx run build -- --configuration production",
+    "build:frontend:dev": "npm --prefix frontend-ngx run build -- --configuration development",
+    "start": "npm run build:frontend && npm run build && node dist/index.js"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "type": "commonjs",
   "dependencies": {
     "drizzle-orm": "1.0.0-rc.4",
