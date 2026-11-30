@@ -33,6 +33,18 @@ EOF
 
 idx=2
 
+# 追加 192.168.0.1 到 192.168.0.254
+for i in $(seq 1 254); do
+  echo "IP.$idx = 192.168.0.$i" >> req.cnf
+  idx=$((idx + 1))
+done
+
+# 追加 192.168.1.1 到 192.168.1.254
+for i in $(seq 1 254); do
+  echo "IP.$idx = 192.168.1.$i" >> req.cnf
+  idx=$((idx + 1))
+done
+
 # 追加 192.168.2.1 到 192.168.2.254
 for i in $(seq 1 254); do
   echo "IP.$idx = 192.168.2.$i" >> req.cnf
@@ -42,6 +54,12 @@ done
 # 追加 192.168.8.1 到 192.168.8.254
 for i in $(seq 1 254); do
   echo "IP.$idx = 192.168.8.$i" >> req.cnf
+  idx=$((idx + 1))
+done
+
+# 追加 192.168.31.1 到 192.168.31.254
+for i in $(seq 1 254); do
+  echo "IP.$idx = 192.168.31.$i" >> req.cnf
   idx=$((idx + 1))
 done
 
